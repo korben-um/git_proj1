@@ -22,7 +22,7 @@
 
 # The title
 
-## About project
+## About about project
 
 This project is the testing of MarkDown markup. Second step is lists testing.
 
